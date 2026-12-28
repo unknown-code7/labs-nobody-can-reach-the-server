@@ -1,0 +1,15 @@
+{
+  "format": "serveracademy",
+  "formatVersion": 1,
+  "kind": "switch-lab",
+  "scope": "vlan-fix-svi-shutdown",
+  "title": "Nobody can reach the server",
+  "createdAt": "2026-12-28T00:36:09.724Z",
+  "app": "Server Academy",
+  "state": [
+    "lab",
+    "tasks",
+    "tasksSkipped"
+  ],
+  "files": []
+}
